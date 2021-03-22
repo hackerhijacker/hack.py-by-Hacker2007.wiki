@@ -1,0 +1,4 @@
+Welcome to the my-first-python3 wiki!
+This is a simple python3 script by me 
+I like to share this to you.
+
