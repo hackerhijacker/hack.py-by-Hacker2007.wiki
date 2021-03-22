@@ -1,0 +1,3 @@
+*Welcome to the hack.py-by-Hacker2007 wiki!*
+This is a simple python3 script by me 
+I like to share this to you.
